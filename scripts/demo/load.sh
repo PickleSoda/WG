@@ -12,7 +12,7 @@
 set -euo pipefail
 
 cd "$(dirname "$0")/../.."
-VERSION="${DEMO_DATA_VERSION:-demo-data-v1}"
+VERSION="${DEMO_DATA_VERSION:-demo-data-v2}"
 URL="${DEMO_DATA_URL:-https://github.com/PickleSoda/history-mapped/releases/download/$VERSION/history-mapped-demo.sql.gz}"
 DC=(docker compose -f docker/docker-compose.yml)
 # DEMO_DB loads into another database of the same server (it must be migrated).

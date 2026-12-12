@@ -153,5 +153,5 @@ the full workflow.
 - [System overview](../architecture/system-overview.md): how the pieces fit together
 - [Demo data](#demo-data): fill the database in a few minutes (`pnpm demo:load`)
 - [Importing data](data-contributor-guide.md): make and import your own data
-- [Demo data release](https://github.com/PickleSoda/history-mapped/releases/tag/demo-data-v1): the files and their licence
+- [Demo data release](https://github.com/PickleSoda/history-mapped/releases/tag/demo-data-v2): the files and their licence
 - [Deployment and operations](../architecture/deployment.md): how the hosted site differs

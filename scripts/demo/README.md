@@ -1,7 +1,7 @@
 # Demo data set
 
 `load.sh` (run as `pnpm demo:load`) downloads `history-mapped-demo.sql.gz` from the repository's
-GitHub release `demo-data-v1` and loads it into the local stack. User guide:
+GitHub release `demo-data-v2` and loads it into the local stack. User guide:
 [Local setup § Demo data](../../docs/implementation-docs/setup.md#demo-data). Licence: [LICENSE.md](LICENSE.md).
 
 ## What is in the file
@@ -11,8 +11,8 @@ geo refs, tags and timeline entries; relationships; geometry periods; chronicles
 map stories; sources; tags; the `ref_*` tables). No users, contributions, chats or pipeline hints.
 
 The entities are the ones that did not come from a bulk Wikidata slice (no `attributes._bulk`), plus
-any bulk row a chronicle or map story uses: 36,267 entities, 75,201 relationships, 314 chronicles
-and 37 map stories in `demo-data-v1`.
+any bulk row a chronicle or map story uses: 36,396 entities, 75,405 relationships, 323 chronicles
+and 384 map stories in `demo-data-v2` (the economic series and entity phases are in it too).
 
 ## Making a new release of the file
 
@@ -27,5 +27,5 @@ and 37 map stories in `demo-data-v1`.
 4. Test it: `DEMO_DB=<a freshly migrated database> bash scripts/demo/load.sh --yes <file>`.
 5. Attach the file and its `sha256sum` output (`<file>.sha256`) to a new release tag, and change
    the default `VERSION` in `load.sh`. The loader takes either the whole file or parts made with
-   `split -b 9500k -d <file> <file>.part-` (`demo-data-v1` is in six parts, because it was uploaded
+   `split -b 9500k -d <file> <file>.part-` (`demo-data-v1` was in six parts, because it was uploaded
    through a tool with a 10 MB limit per file).

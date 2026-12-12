@@ -76,6 +76,18 @@ outcomes are in `output/writer/corrections/outcomes-20261202.tsv`.
   (HUAC and others). Move those links to a US House entity (Q11701), creating it if needed.
 - [ ] **Cape Colony's `controlled_by` links** to the British Empire and the UK still end in 1961;
   the colony now ends in 1910 (fact correction approved 2026-12-02).
+- [ ] **Search by alternative name.** Entities are found by name only; an alias or a native-language
+  name does not match yet (`entity_aliases` and `entity_names` exist).
+- [ ] **"Aegean" (4df69790-2a69-4680-89ae-361475f22653, Q34575) is the Aegean Sea,** typed
+  `political_entity`. Retype it to a geographic type or delete it.
+- [ ] **"England (from 927)" shows for 1950** in what-was-happening. Not investigated.
+- [ ] **37 minor trade routes have no drawn line** (about 0.8M tokens with the route-path-author agent).
+- [ ] **Audit flags not reviewed:** 10 economic crises and 18 industrial entities (for example
+  "Athenaeum Press Building").
+- [ ] **Check the admin edit form on a `geometry_period` entity** on api.historymapped.org (shipped
+  with migration 2026_12_02_000001, not looked at on prod).
+- [ ] **World map shaded by GDP per person** (a choropleth from the Maddison series for the timeline
+  year) is an idea only; the user has not decided to build it.
 
 ## Found in the 2026-11-14 docs review
 
